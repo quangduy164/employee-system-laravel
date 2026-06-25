@@ -51,7 +51,7 @@ function App() {
 
   return (
     <div style={{ maxWidth: 600, margin: '40px auto', fontFamily: 'sans-serif' }}>
-      <h1>Quản lý Nhân viên</h1>
+      <h1>Employee Management</h1>
 
       <form onSubmit={handleCreate} style={{ marginBottom: 20 }}>
         <input
